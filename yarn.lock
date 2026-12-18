@@ -1174,8 +1174,8 @@
 
 "@semantic-release/changelog@semantic-release/changelog":
   version "0.0.0-development"
-  uid "28dab0132538fbd138f748033e022945d826c229"
-  resolved "https://codeload.github.com/semantic-release/changelog/tar.gz/28dab0132538fbd138f748033e022945d826c229"
+  uid e14f5a01e965e983c8d7b14d61c1ded62cec3f97
+  resolved "https://codeload.github.com/semantic-release/changelog/tar.gz/e14f5a01e965e983c8d7b14d61c1ded62cec3f97"
   dependencies:
     "@semantic-release/error" "^4.0.0"
     aggregate-error "^5.0.0"
